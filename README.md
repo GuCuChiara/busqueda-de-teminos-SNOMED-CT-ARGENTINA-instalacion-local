@@ -1,4 +1,4 @@
-#Busqueda-de-teminos-SNOMED-CT-ARGENTINA-instalacion-local.
+# Busqueda-de-teminos-SNOMED-CT-ARGENTINA-instalacion-local.
 
 Script python de consulta al servidor snowstorm instalado en local (WINDOWS 10). 
 
